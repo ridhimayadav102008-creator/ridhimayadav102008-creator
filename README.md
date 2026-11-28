@@ -23,14 +23,15 @@
 
 ## 🚀 Featured Projects
 
-### 1. Personal Website
-- A personal website built using HTML and CSS.
-- Explored webpage structure, styling and basic web development.
-  
+### 1. Personal Portfolio Website
+- Created a personal portfolio using HTML and CSS.
+- Showcases personal information, skills and projects.
+- [View Project](https://github.com/ridhimayadav102008-creator/My-Personal-Portfolio.git)
+
 ### 2. L-Shape Blind Corner Prevention System
 - Developed a physical working model as part of the Maker's Lab project.
 - Focused on improving safety and preventing potential collisions at blind L-shaped corners.
-- Explored practical problem-solving through model building and hardware integration.
+- [View Project](https://github.com/ridhimayadav102008-creator/Blind-corner-collision-prevention-system.git)
 
 ### 3. CSE103 LAB3
 - Practised Git and GitHub workflows, repository management and API interaction.
@@ -40,11 +41,15 @@
 - Developed as an Electronics project.
 - A vibration-based road monitoring system designed to assess vehicle impact on roads.
 - Aims to identify potential road damage risks caused by heavy vehicles.
+- [View Project](https://github.com/ridhimayadav102008-creator/Piezo-Guard.git).
 
-### 5. Personal Portfolio Website
-- Created a personal portfolio using HTML and CSS.
-- Showcases personal information, skills and projects.
-- Practised webpage structure, styling and responsive design.
+
+### 5. TechFest Registration Website
+- Created a TechFest registration webpage using HTML and CSS.
+- Designed a registration interface with structured forms and webpage elements.
+- Applied HTML for webpage structure and CSS for styling.
+- [View Project](https://github.com/ridhimayadav102008-creator/TechFest-Regustration-Form.git)
+
 
 
 ## 📚 Currently Learning
