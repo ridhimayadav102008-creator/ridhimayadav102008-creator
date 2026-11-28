@@ -48,7 +48,7 @@
 - Created a TechFest registration webpage using HTML and CSS.
 - Designed a registration interface with structured forms and webpage elements.
 - Applied HTML for webpage structure and CSS for styling.
-- [View Project](https://github.com/ridhimayadav102008-creator/TechFest-Regustration-Form.git)
+- [View Project](https://github.com/ridhimayadav102008-creator/TechFest-Registration-Form.git)
 
 
 
